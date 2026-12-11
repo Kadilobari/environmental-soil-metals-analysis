@@ -1,0 +1,26 @@
+{
+  "workbook": "data/raw/Tuccillo_et_al_2023_dataset.xlsx",
+  "sheet_name": 0,
+  "output_clean_csv": "data/processed/soil_metals_clean.csv",
+  "screening_value_pb_mg_kg": 400,
+  "column_map": {
+    "sample_id": null,
+    "group": "REPLACE_WITH_SAMPLE_GROUP_COLUMN",
+    "Pb": "REPLACE_WITH_LEAD_CONCENTRATION_COLUMN",
+    "As": null,
+    "Cd": null,
+    "Co": null,
+    "Cr": null,
+    "Cu": null,
+    "Ni": null,
+    "Zn": null
+  },
+  "group_map": {
+    "onsite": "On-site",
+    "on-site": "On-site",
+    "offsite": "Off-site",
+    "off-site": "Off-site",
+    "cemetery": "Cemetery"
+  },
+  "concentration_unit": "mg/kg"
+}
