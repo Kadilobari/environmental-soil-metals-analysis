@@ -1,0 +1,3 @@
+receptor,soil_ingestion_rate_mg_day,exposure_frequency_days_year,exposure_duration_years,body_weight_kg,fraction_from_contaminated_source,source_citation,notes
+Adult,,,,,,,Enter values supported by a defined receptor scenario and cited guidance.
+Child,,,,,,,Enter age-specific values supported by a defined receptor scenario and cited guidance.

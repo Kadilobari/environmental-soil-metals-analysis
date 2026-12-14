@@ -1,0 +1,8 @@
+element_or_species,oral_RfD_mg_kg_day,oral_CSF_per_mg_kg_day,chemical_species,source_database,source_url,assessment_date,notes
+Lead (Pb),,,Total Pb in soil; speciation not supplied,EPA IRIS / authoritative assessment,,,Do not assign a conventional EPA oral RfD or oral CSF without a defensible authoritative value; lead requires lead-specific assessment.
+Chromium,,,Cr species not resolved,EPA IRIS / authoritative assessment,,,Total chromium cannot be assumed to be Cr(VI) or Cr(III). Speciation required for species-specific toxicity values.
+Nickel,,,Nickel species not resolved,EPA IRIS / authoritative assessment,,,Select toxicity value only after confirming compound/species and applicable route.
+Zinc,,,Total Zn in soil,EPA IRIS / authoritative assessment,,,Verify applicable chronic oral toxicity value and exposure context before use.
+Barium,,,Total Ba in soil,EPA IRIS / authoritative assessment,,,Confirm chemical form and current authoritative value before use.
+Cadmium,,,Total Cd in soil,EPA IRIS / authoritative assessment,,,"Confirm route, dietary versus water basis, bioavailability and applicable assessment."
+Cobalt,,,Total Co in soil,EPA IRIS / authoritative assessment,,,Confirm chemical form and current authoritative value before use.
